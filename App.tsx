@@ -1,16 +1,17 @@
+
 import { View, Text, Button, Alert } from 'react-native';
 
 export default function App() {
   return (
     <View>
-      <Text>PEPITOapp</Text>
-      <Text>Menú principal</Text>
-      <Button title="Mis cursos"
-        onPress={() => Alert.alert('2E2', 'QUIMICA, FISICA')} />
-      <Button title="Tareas"
-        onPress={() => Alert.alert('Tareas', 'FISICA')} />
-      <Button title="Perfil"
-        onPress={() => Alert.alert('Perfil', 'MIDO 1,67')} />
+      <Text>Unidad Educativa Tecnico Salesiano</Text>
+      <Text>Bienvenidos a la mejor institucion educativa</Text>
+      <Button title="Oferta académica"
+        onPress={() => Alert.alert('Baratos', 'a 2 dolares')} />
+      <Button title=" Horarios"
+        onPress={() => Alert.alert('Los mejores', 'TODO EL DIA')} />
+      <Button title="Contacto"
+        onPress={() => Alert.alert('Perfil', 'Aquí estará tu representante')} />
     </View>
   );
 }
